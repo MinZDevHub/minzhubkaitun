@@ -495,8 +495,9 @@ else
 		return math.clamp(math.min(s.X, s.Y) / 600, 0.3, 0.5)
 	end
 	local gradColor = ColorSequence.new({
-		ColorSequenceKeypoint.new(0, Color3.fromRGB(180, 255, 224)),
-		ColorSequenceKeypoint.new(1, Color3.fromRGB(255, 200, 150))
+		ColorSequenceKeypoint.new(0, Color3.fromRGB(255, 255, 255)),    -- Trắng sáng ở trên
+		ColorSequenceKeypoint.new(0.4, Color3.fromRGB(215, 165, 255)),  -- Tím nhạt pha trắng
+		ColorSequenceKeypoint.new(1, Color3.fromRGB(145, 45, 240))      -- Tím đậm ở dưới
 	})
 	local statusGradColor = ColorSequence.new({
 		ColorSequenceKeypoint.new(0, Color3.fromRGB(255, 220, 220)),
