@@ -476,7 +476,7 @@ else
 		end
 	end)
 	local screenGui = Instance.new("ScreenGui")
-	screenGui.Name = "LotusHubGUI"
+	screenGui.Name = "MinZHubGUI"
 	screenGui.ResetOnSpawn = false
 	screenGui.IgnoreGuiInset = true
 	screenGui.Parent = gethui and gethui() or cloneref(game:GetService("CoreGui"))
@@ -535,7 +535,7 @@ else
 		return t
 	end
 	local logo = Instance.new("ImageLabel", frame)
-	logo.Image = "rbxassetid://86123072604262"
+	logo.Image = "rbxassetid://84528526044551"
 	logo.BackgroundTransparency = 1
 	logo.AnchorPoint = Vector2.new(0.5, 0.5)
 	logo.Position = UDim2.new(0.5, 0, 0.2, 0)
@@ -1947,7 +1947,7 @@ local zQuestProRemote = game.ReplicatedStorage.Remotes:FindFirstChild("RefreshZQ
 if PLACE_ID.sea2() and zQuestProRemote then
 	local zQuestProConnection = zQuestProRemote.OnClientEvent:Connect(function(a)
 		if a == "promptDialogue" then
-			warn("Lotus Hub : Finished cutscene")
+			warn("MinZ Hub : Finished cutscene")
 			hopLowServer()
 		end
 	end)
