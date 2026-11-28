@@ -625,7 +625,7 @@ else
 		TextTransparency = 0,
 	}):Play()
 	local discordText = Instance.new("TextLabel", frame)
-	discordText.Text = "discord.gg/piggystore"
+	discordText.Text = "discord.gg/zmclonetab"
 	discordText.Font = Enum.Font.GothamMedium
 	discordText.TextColor3 = Color3.fromRGB(255, 200, 200)
 	discordText.TextTransparency = 0.4
